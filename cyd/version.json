@@ -1,6 +1,6 @@
 
 {
-  "version": "2.5",
+  "version": "2.4",
   "url": "https://raw.githubusercontent.com/phongdmx/dmxphong/main/cyd/dmx_cyd.bin",
   "notes": "phiên bản 2.1 : cho phép tùy chỉnh riêng góc chiếu của riêng từng beam , \n- ver2.2 : có thể dùng điện thoại/ laptop để chạy song song điều chỉnh thiết bị \n- ver2.3 : thêm bộ nhớ trong cho chức năng sao lưu cấu hình , chỉnh lại giao diện inver  pan tilt sang tab beam . \n- ver2.4: thêm tính năng chọn cảnh tự khởi đông khi mở nguồn thiết bị , fix lag web",
   "board": "cyd-2432s028",

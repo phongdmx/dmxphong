@@ -1,6 +1,6 @@
 
 {
-  "version": "3.2",
+  "version": "3.1",
   "url": "https://raw.githubusercontent.com/phongdmx/dmxphong/main/cyd/dmx_cyd.bin",
   "notes": "  Ver 3.1 : thêm kết nối bằng cáp usb giúp kết nối với laptop ổn định hơn , nâng cấp giao diện trên laptop đẹp và dễ sử dụng hơn .  \n- ver2.5 : thêm logo khởi động , thêm trái châu , chỉnh vị trí từng đèn trong tab sân khấu , đặt màu nền ,thêm hiệu ứng quét hình tròn trong hiệu ứng beam , thêm chức năng test kênh dmx512 trong cài đặt , tự check bản cập nhập    ",
   "board": "cyd-2432s028",

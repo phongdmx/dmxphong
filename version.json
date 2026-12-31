@@ -1,5 +1,5 @@
   {
-  "version": "6.7",
+  "version": "6.9",
   "url": "https://raw.githubusercontent.com/phongdmx/dmxphong/main/DMX4.6.bin",
   "notes": "- MỚI ver6.9 : nâng cấp giao diện sử dụng trên laptop lên phong cách mới đẹp và dễ sử dụng hơn , thêm tính năng map phím , auto 3 . thêm hiệu ứng màu cho beam . và vài thay đổi nhỏ khác . nếu dùng laptop hãy cắm cáp usb để dùng ổn định ,  chi tiết ib shop   \n- ver6.4 : tích hợp điều chỉnh hướng cho từng cây beam và tinh chỉnh lại inver pan til , fix lỗi chọn công xuất phát sóng wifi , tự check phiên bản cập nhập , lên 16 cảnh ext , fix nhiễu phím nhấn khi nối dài dây . lưu ý : nên nhấn sao lưu cấu hình trước khi update \n-ver 6.5 : giờ đây có thể kết nối thiết bị với laptop qua dây cáp usb giúp tín hiệu luôn ổn định , một giải pháp cứu cánh cho các thiết bị có wifi không ổn định , cập nhập xong hãy nhập địa chỉ dmxled.pages.dev trên trình duyệt để sử dụng . "
 }
